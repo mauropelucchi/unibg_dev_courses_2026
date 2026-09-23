@@ -1,6 +1,19 @@
 # Prerequisites
 *.d
 
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# macOS resource forks
+._*
+
+# Finder metadata
+.Spotlight-V100
+.Trashes
+.fseventsd
+
 # Compiled Object files
 *.slo
 *.lo
